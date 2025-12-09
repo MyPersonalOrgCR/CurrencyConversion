@@ -25,10 +25,4 @@ It uses a local JSON file for exchange rates, with the ability to override via *
 
 ---
 
-## Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/CurrencyConverterAPI.git
 

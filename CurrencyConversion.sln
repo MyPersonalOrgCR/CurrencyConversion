@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyConversion", "CurrencyConversion\CurrencyConversion.csproj", "{B04CF170-12CB-4370-A6F9-16658BDDF067}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyConversion.test", "CurrencyConversion.test\CurrencyConversion.test.csproj", "{D7186909-29C1-44BE-A1B2-58247DF519EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B04CF170-12CB-4370-A6F9-16658BDDF067}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B04CF170-12CB-4370-A6F9-16658BDDF067}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B04CF170-12CB-4370-A6F9-16658BDDF067}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B04CF170-12CB-4370-A6F9-16658BDDF067}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7186909-29C1-44BE-A1B2-58247DF519EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7186909-29C1-44BE-A1B2-58247DF519EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7186909-29C1-44BE-A1B2-58247DF519EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7186909-29C1-44BE-A1B2-58247DF519EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA0822D1-4026-4578-9F3D-A5FA2C5713FE}
+	EndGlobalSection
+EndGlobal

@@ -37,4 +37,11 @@ public class CurrencyController : ControllerBase
         return Ok(new { message = "Rates refreshed successfully" });
     }
 
+     [HttpPost("Test")]
+ public IActionResult Test()
+ {
+     _converter.RefreshRates();
+     return Ok(new { message = "Rates refreshed successfully" });
+ }
+
 }
